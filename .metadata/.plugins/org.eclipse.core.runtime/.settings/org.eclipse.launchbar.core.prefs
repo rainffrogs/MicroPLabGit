@@ -1,10 +1,11 @@
 LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch=x86_64
 LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
 LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=win32
-configDescList=org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:True_Lab_3_2 LinkServer Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:LAB3_MEAN_VAR_HW LinkServer Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:LAB3_Mean_Var_Semi LinkServer Debug,org.eclipse.launchbar.core.descriptorType.default\:lpcxpresso55s69_hello_world_swo_cm33_core0.axf,org.eclipse.launchbar.core.descriptorType.default\:lpcxpresso55s69_hello_world_cm33_core0.axf
+configDescList=org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:LAB3_MEAN_VAR_HW LinkServer Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:LAB3_Mean_Var_Semi LinkServer Debug,org.eclipse.launchbar.core.descriptorType.default\:lpcxpresso55s69_hello_world_swo_cm33_core0.axf,org.eclipse.launchbar.core.descriptorType.default\:lpcxpresso55s69_hello_world_cm33_core0.axf,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:True_Lab_3_2 LinkServer Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Lab_4 LinkServer Debug
 eclipse.preferences.version=1
 org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:LAB3_MEAN_VAR_HW\ LinkServer\ Debug/activeLaunchMode=debug
 org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:LAB3_MEAN_VAR_HW\ LinkServer\ Debug/activeLaunchTarget=null\:---
+org.eclipse.launchbar.core.descriptorType.default\:Lab_4\ LinkServer\ Debug/activeLaunchMode=debug
 org.eclipse.launchbar.core.descriptorType.default\:True_Lab_3_2\ LinkServer\ Debug/activeLaunchMode=debug
 org.eclipse.launchbar.core.descriptorType.default\:lpcxpresso55s69_hello_world_cm33_core0\ LinkServer\ Debug/activeLaunchMode=debug
 org.eclipse.launchbar.core.descriptorType.default\:lpcxpresso55s69_hello_world_cm33_core0\ LinkServer\ Debug/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local

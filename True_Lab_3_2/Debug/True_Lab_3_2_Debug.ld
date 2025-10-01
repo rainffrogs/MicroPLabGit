@@ -6,7 +6,7 @@
  * Generated linker script file for LPC55S69
  * Created from linkscript.ldt by FMCreateLinkLibraries
  * Using Freemarker v2.3.30
- * MCUXpresso IDE v25.6 [Build 136] [2025-06-27] on Sep 24, 2025, 3:36:28 PM
+ * MCUXpresso IDE v25.6 [Build 136] [2025-06-27] on Oct 1, 2025, 3:17:03 PM
  */
 
 INCLUDE "True_Lab_3_2_Debug_library.ld"
