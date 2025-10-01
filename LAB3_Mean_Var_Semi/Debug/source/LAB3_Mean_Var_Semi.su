@@ -1,0 +1,4 @@
+../source/LAB3_Mean_Var_Semi.c:31:5:main	56	static
+../source/LAB3_Mean_Var_Semi.c:54:7:find_mean	24	static
+../source/LAB3_Mean_Var_Semi.c:62:7:find_variance	32	static
+../source/LAB3_Mean_Var_Semi.c:72:6:print_statistics	16	static

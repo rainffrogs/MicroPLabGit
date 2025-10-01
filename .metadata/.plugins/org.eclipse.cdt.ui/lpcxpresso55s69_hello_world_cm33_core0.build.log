@@ -1,0 +1,11 @@
+15:08:10 **** Incremental Build of configuration Debug for project lpcxpresso55s69_hello_world_cm33_core0 ****
+make -r -j16 all 
+make[1]: Nothing to be done for 'main-build'.
+Performing post-build steps
+arm-none-eabi-size "lpcxpresso55s69_hello_world_cm33_core0.axf"; # arm-none-eabi-objcopy -v -O binary "lpcxpresso55s69_hello_world_cm33_core0.axf" "lpcxpresso55s69_hello_world_cm33_core0.bin" ; # checksum -p LPC55S69 -d "lpcxpresso55s69_hello_world_cm33_core0.bin";
+   text	   data	    bss	    dec	    hex	filename
+  13452	      8	   8472	  21932	   55ac	lpcxpresso55s69_hello_world_cm33_core0.axf
+ 
+
+15:08:10 Build Finished. 0 errors, 0 warnings. (took 328ms)
+
